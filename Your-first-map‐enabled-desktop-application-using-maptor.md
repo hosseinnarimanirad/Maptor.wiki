@@ -7,11 +7,6 @@ A demonstration of building map-enabled applications with minimal code using the
 
 ![Maptor Sample Application Screenshot](https://github.com/user-attachments/assets/e4c20caf-89a6-4b95-850e-31f30f8639cc)
 
-## ✨ Features
-
-- 🗺️ **Interactive Map Display** with multiple layer support
-- 📏 **Measurement Tools** for distance and area 
-
 ## 🚀 Building Your Own Map Application
 
 ### Prerequisites
