@@ -157,4 +157,4 @@ public struct BoundingBox
 
 ---
 
-*For more detailed examples, see the [Examples](Examples.md) page*
+*For more detailed examples, see the [Examples](IRI.Maptor.Sta.ShapefileFormat-Examples) page*

@@ -126,4 +126,4 @@ catch (FileNotFoundException ex)
 
 ---
 
-*For more examples, see the [Examples](Examples.md) page*
+*For more examples, see the [Examples](IRI.Maptor.Sta.ShapefileFormat-Examples) page*

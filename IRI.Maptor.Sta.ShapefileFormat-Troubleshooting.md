@@ -249,4 +249,4 @@ Console.WriteLine($"Read back {readShapes.Count()} shapes");
 
 ---
 
-*For more help, see the [API Reference](API-Reference.md) or create an issue on GitHub*
+*For more help, see the [API Reference](IRI.Maptor.Sta.ShapefileFormat-API-Reference) or create an issue on GitHub*

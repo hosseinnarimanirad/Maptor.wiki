@@ -7,14 +7,14 @@ Welcome to the IRI.Maptor.Sta group of libraries - the standard collection of sp
 ### IRI.Maptor.Sta.ShapefileFormat
 Complete ESRI Shapefile format support for reading, writing, and converting spatial data.
 
-- **[🏠 Home](IRI.Maptor.Sta.ShapefileFormat/Home.md)** - ShapefileFormat overview
-- **[⚙️ Installation](IRI.Maptor.Sta.ShapefileFormat/Installation.md)** - Setup and installation guide
-- **[📖 Usage Guide](IRI.Maptor.Sta.ShapefileFormat/Usage-Guide.md)** - Comprehensive usage documentation
-- **[🔧 API Reference](IRI.Maptor.Sta.ShapefileFormat/API-Reference.md)** - Complete API documentation
-- **[🌐 Internationalization](IRI.Maptor.Sta.ShapefileFormat/Internationalization.md)** - Encoding and character support
-- **[🗺️ Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat/Coordinate-Systems.md)** - Projections and transformations
-- **[💡 Examples](IRI.Maptor.Sta.ShapefileFormat/Examples.md)** - Code examples and tutorials
-- **[❓ Troubleshooting](IRI.Maptor.Sta.ShapefileFormat/Troubleshooting.md)** - FAQ and common issues
+- **[🏠 Home](IRI.Maptor.Sta.ShapefileFormat-Home)** - ShapefileFormat overview
+- **[⚙️ Installation](IRI.Maptor.Sta.ShapefileFormat-Installation)** - Setup and installation guide
+- **[📖 Usage Guide](IRI.Maptor.Sta.ShapefileFormat-Usage-Guide)** - Comprehensive usage documentation
+- **[🔧 API Reference](IRI.Maptor.Sta.ShapefileFormat-API-Reference)** - Complete API documentation
+- **[🌐 Internationalization](IRI.Maptor.Sta.ShapefileFormat-Internationalization)** - Encoding and character support
+- **[🗺️ Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat-Coordinate-Systems)** - Projections and transformations
+- **[💡 Examples](IRI.Maptor.Sta.ShapefileFormat-Examples)** - Code examples and tutorials
+- **[❓ Troubleshooting](IRI.Maptor.Sta.ShapefileFormat-Troubleshooting)** - FAQ and common issues
 
 ## 🎯 What is IRI.Maptor.Sta?
 
@@ -49,8 +49,8 @@ foreach (var shape in shapes)
 
 ## 🔗 Related Groups
 
-- **[IRI.Maptor.Ket](../IRI.Maptor.Ket/Home.md)** - Advanced spatial operations
-- **[IRI.Maptor.Jab](../IRI.Maptor.Jab/Home.md)** - Desktop and application libraries
+- **[IRI.Maptor.Ket](IRI.Maptor.Ket-Home)** - Advanced spatial operations
+- **[IRI.Maptor.Jab](IRI.Maptor.Jab-Home)** - Desktop and application libraries
 
 ---
 

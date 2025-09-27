@@ -17,8 +17,8 @@ The IRI.Maptor.Ket group provides advanced spatial analysis capabilities:
 
 ## 🔗 Related Groups
 
-- **[IRI.Maptor.Sta](../IRI.Maptor.Sta/Home.md)** - Standard spatial data processing
-- **[IRI.Maptor.Jab](../IRI.Maptor.Jab/Home.md)** - Desktop and application libraries
+- **[IRI.Maptor.Sta](IRI.Maptor.Sta-Home)** - Standard spatial data processing
+- **[IRI.Maptor.Jab](IRI.Maptor.Jab-Home)** - Desktop and application libraries
 
 ---
 

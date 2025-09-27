@@ -9,7 +9,7 @@ The Maptor ecosystem is organized into three main groups:
 ### 📦 IRI.Maptor.Sta
 Standard libraries for spatial data processing and format support:
 
-- **[IRI.Maptor.Sta.ShapefileFormat](IRI.Maptor.Sta/IRI.Maptor.Sta.ShapefileFormat/Home.md)** - ESRI Shapefile format support
+- **[IRI.Maptor.Sta.ShapefileFormat](IRI.Maptor.Sta.ShapefileFormat-Home)** - ESRI Shapefile format support
 - *Additional Sta libraries will be documented here as they are added*
 
 ### 🔧 IRI.Maptor.Ket
@@ -27,10 +27,6 @@ Desktop and application libraries for building mapping applications:
 ### Installation
 ```bash
 # Core functionality
-Install-Package IRI.Maptor.Sta.Common
-Install-Package IRI.Maptor.Sta.Spatial
-
-# Format support
 Install-Package IRI.Maptor.Sta.ShapefileFormat
 
 # Desktop applications
@@ -54,8 +50,8 @@ foreach (var shape in shapes)
 
 ## 📖 Getting Started
 
-- **[Your First Map Application](Getting-Started/Your-first-map-enabled-desktop-application.md)** - Build a WPF mapping app
-- **[ShapefileFormat Documentation](IRI.Maptor.Sta/IRI.Maptor.Sta.ShapefileFormat/Home.md)** - Complete Shapefile library documentation
+- **[Your First Map Application](Your-first-map-enabled-desktop-application)** - Build a WPF mapping app
+- **[ShapefileFormat Documentation](IRI.Maptor.Sta.ShapefileFormat-Home)** - Complete Shapefile library documentation
 
 ## 🔗 External Resources
 

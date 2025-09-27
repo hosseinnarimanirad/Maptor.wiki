@@ -238,4 +238,4 @@ await foreach (var shape in Shapefile.ReadShapesStreamAsync("huge_file.shp"))
 
 ---
 
-*For more detailed information, see the [API Reference](API-Reference.md) and [Usage Guide](Usage-Guide.md)*
+*For more detailed information, see the [API Reference](IRI.Maptor.Sta.ShapefileFormat-API-Reference) and [Usage Guide](IRI.Maptor.Sta.ShapefileFormat-Usage-Guide)*

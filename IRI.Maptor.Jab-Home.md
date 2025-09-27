@@ -18,12 +18,12 @@ The IRI.Maptor.Jab group provides application development capabilities:
 ## 🚀 Getting Started
 
 For a complete example of building a map-enabled desktop application, see:
-- **[Your First Map Application](../Getting-Started/Your-first-map-enabled-desktop-application.md)**
+- **[Your First Map Application](Your-first-map-enabled-desktop-application)**
 
 ## 🔗 Related Groups
 
-- **[IRI.Maptor.Sta](../IRI.Maptor.Sta/Home.md)** - Standard spatial data processing
-- **[IRI.Maptor.Ket](../IRI.Maptor.Ket/Home.md)** - Advanced spatial operations
+- **[IRI.Maptor.Sta](IRI.Maptor.Sta-Home)** - Standard spatial data processing
+- **[IRI.Maptor.Ket](IRI.Maptor.Ket-Home)** - Advanced spatial operations
 
 ---
 

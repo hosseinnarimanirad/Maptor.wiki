@@ -157,4 +157,4 @@ var transformedShapes = shapes
 
 ---
 
-*For more examples, see the [Examples](Examples.md) page*
+*For more examples, see the [Examples](IRI.Maptor.Sta.ShapefileFormat-Examples) page*

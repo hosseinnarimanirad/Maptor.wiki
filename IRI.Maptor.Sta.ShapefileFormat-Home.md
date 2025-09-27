@@ -6,14 +6,14 @@ Welcome to the comprehensive documentation for the IRI.Maptor.Sta.ShapefileForma
 
 | Topic | Description |
 |-------|-------------|
-| [🏠 Home](Home.md) | This overview page |
-| [⚙️ Installation](Installation.md) | Setup and installation guide |
-| [📖 Usage Guide](Usage-Guide.md) | Comprehensive usage documentation |
-| [🔧 API Reference](API-Reference.md) | Complete API documentation |
-| [🌐 Internationalization](Internationalization.md) | Encoding and character support |
-| [🗺️ Coordinate Systems](Coordinate-Systems.md) | Projections and transformations |
-| [💡 Examples](Examples.md) | Code examples and tutorials |
-| [❓ Troubleshooting](Troubleshooting.md) | FAQ and common issues |
+| [🏠 Home](IRI.Maptor.Sta.ShapefileFormat-Home) | This overview page |
+| [⚙️ Installation](IRI.Maptor.Sta.ShapefileFormat-Installation) | Setup and installation guide |
+| [📖 Usage Guide](IRI.Maptor.Sta.ShapefileFormat-Usage-Guide) | Comprehensive usage documentation |
+| [🔧 API Reference](IRI.Maptor.Sta.ShapefileFormat-API-Reference) | Complete API documentation |
+| [🌐 Internationalization](IRI.Maptor.Sta.ShapefileFormat-Internationalization) | Encoding and character support |
+| [🗺️ Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat-Coordinate-Systems) | Projections and transformations |
+| [💡 Examples](IRI.Maptor.Sta.ShapefileFormat-Examples) | Code examples and tutorials |
+| [❓ Troubleshooting](IRI.Maptor.Sta.ShapefileFormat-Troubleshooting) | FAQ and common issues |
 
 ## 🎯 What is IRI.Maptor.Sta.ShapefileFormat?
 

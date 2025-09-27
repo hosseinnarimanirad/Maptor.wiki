@@ -56,4 +56,4 @@ Console.WriteLine($"ShapefileFormat version: {version}");
 
 ---
 
-*For more detailed troubleshooting, see the [Troubleshooting Guide](Troubleshooting.md)*
+*For more detailed troubleshooting, see the [Troubleshooting Guide](IRI.Maptor.Sta.ShapefileFormat-Troubleshooting)*
