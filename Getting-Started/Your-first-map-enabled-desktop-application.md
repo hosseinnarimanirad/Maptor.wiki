@@ -23,7 +23,7 @@ A demonstration of building map-enabled applications with minimal code using the
 dotnet add package IRI.Maptor.Jab.Controls 
 ```
 
-📍 Reference the Maptor’s resource files in App.xaml
+📍 Reference the Maptor's resource files in App.xaml
 ```
 <Application.Resources>
     <ResourceDictionary>
