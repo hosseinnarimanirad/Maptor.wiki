@@ -7,10 +7,7 @@ Welcome to the comprehensive documentation for the IRI.Maptor.Sta.ShapefileForma
 | Topic | Description |
 |-------|-------------|
 | [🏠 Home](IRI.Maptor.Sta.ShapefileFormat-Home) | This overview page |
-| [⚙️ Installation](IRI.Maptor.Sta.ShapefileFormat-Installation) | Setup and installation guide |
 | [📖 Usage Guide](IRI.Maptor.Sta.ShapefileFormat-Usage-Guide) | Comprehensive usage documentation |
-| [🔧 API Reference](IRI.Maptor.Sta.ShapefileFormat-API-Reference) | Complete API documentation |
-| [🌐 Internationalization](IRI.Maptor.Sta.ShapefileFormat-Internationalization) | Encoding and character support |
 | [🗺️ Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat-Coordinate-Systems) | Projections and transformations |
 | [💡 Examples](IRI.Maptor.Sta.ShapefileFormat-Examples) | Code examples and tutorials |
 | [❓ Troubleshooting](IRI.Maptor.Sta.ShapefileFormat-Troubleshooting) | FAQ and common issues |
@@ -26,12 +23,30 @@ The IRI.Maptor.Sta.ShapefileFormat library is a comprehensive .NET Standard 2.1 
 - **High Performance**: Memory-efficient streaming APIs for large datasets
 - **Type Safety**: Strongly-typed attribute data handling
 
-## 🚀 Quick Start
+## Prerequisites
 
-### Installation
+- .NET Standard 2.1 or higher
+- Visual Studio 2019 or later (for development)
+- Windows, macOS, or Linux (cross-platform support)
+
+## Package Manager Installation
+
+### NuGet Package Manager
 ```bash
 Install-Package IRI.Maptor.Sta.ShapefileFormat
 ```
+
+### .NET CLI
+```bash
+dotnet add package IRI.Maptor.Sta.ShapefileFormat
+```
+
+### PackageReference
+```xml
+<PackageReference Include="IRI.Maptor.Sta.ShapefileFormat" Version="1.0.0" />
+```
+
+## 🚀 Quick Start 
 
 ### Basic Usage
 ```csharp
