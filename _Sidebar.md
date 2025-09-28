@@ -5,21 +5,26 @@
 ## 📚 Library Groups
 
 ### 📦 IRI.Maptor.Sta
-- [IRI.Maptor.Sta Home](IRI.Maptor.Sta-Home)
-- [ShapefileFormat Home](IRI.Maptor.Sta.ShapefileFormat/Home)
-- [ShapefileFormat Installation](IRI.Maptor.Sta.ShapefileFormat/Installation)
-- [ShapefileFormat Usage Guide](IRI.Maptor.Sta.ShapefileFormat/Usage-Guide)
-- [ShapefileFormat Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat/Coordinate-Systems)
-- [ShapefileFormat Internationalization](IRI.Maptor.Sta.ShapefileFormat/Internationalization)
-- [ShapefileFormat Examples](IRI.Maptor.Sta.ShapefileFormat/Examples)
-- [ShapefileFormat API Reference](IRI.Maptor.Sta.ShapefileFormat/API-Reference)
-- [ShapefileFormat Troubleshooting](IRI.Maptor.Sta.ShapefileFormat/Troubleshooting)
+
+<details>
+<summary>📁 IRI.Maptor.Sta.ShapefileFormat</summary>
+
+- [Home](IRI.Maptor.Sta.ShapefileFormat/Home)
+- [Installation](IRI.Maptor.Sta.ShapefileFormat/Installation)
+- [Usage Guide](IRI.Maptor.Sta.ShapefileFormat/Usage-Guide)
+- [API Reference](IRI.Maptor.Sta.ShapefileFormat/API-Reference)
+- [Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat/Coordinate-Systems)
+- [Internationalization](IRI.Maptor.Sta.ShapefileFormat/Internationalization)
+- [Examples](IRI.Maptor.Sta.ShapefileFormat/Examples)
+- [Troubleshooting](IRI.Maptor.Sta.ShapefileFormat/Troubleshooting)
+
+</details>
 
 ### 🔧 IRI.Maptor.Ket
-- [IRI.Maptor.Ket Home](IRI.Maptor.Ket-Home)
+*Coming Soon*
 
 ### 🖥️ IRI.Maptor.Jab
-- [IRI.Maptor.Jab Home](IRI.Maptor.Jab-Home)
+*Coming Soon*
 
 ## 🚀 Getting Started
 - [Your First Map Application](Your-first-map-enabled-desktop-application)
