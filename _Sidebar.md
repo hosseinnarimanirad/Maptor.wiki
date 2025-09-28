@@ -6,14 +6,14 @@
 
 ### 📦 IRI.Maptor.Sta
 - [IRI.Maptor.Sta Home](IRI.Maptor.Sta-Home)
-- [ShapefileFormat Home](IRI.Maptor.Sta.ShapefileFormat-Home)
-- [ShapefileFormat Installation](IRI.Maptor.Sta.ShapefileFormat-Installation)
-- [ShapefileFormat Usage Guide](IRI.Maptor.Sta.ShapefileFormat-Usage-Guide)
-- [ShapefileFormat API Reference](IRI.Maptor.Sta.ShapefileFormat-API-Reference)
-- [ShapefileFormat Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat-Coordinate-Systems)
-- [ShapefileFormat Internationalization](IRI.Maptor.Sta.ShapefileFormat-Internationalization)
-- [ShapefileFormat Examples](IRI.Maptor.Sta.ShapefileFormat-Examples)
-- [ShapefileFormat Troubleshooting](IRI.Maptor.Sta.ShapefileFormat-Troubleshooting)
+- [ShapefileFormat Home](IRI.Maptor.Sta.ShapefileFormat/Home)
+- [ShapefileFormat Installation](IRI.Maptor.Sta.ShapefileFormat/Installation)
+- [ShapefileFormat Usage Guide](IRI.Maptor.Sta.ShapefileFormat/Usage-Guide)
+- [ShapefileFormat Coordinate Systems](IRI.Maptor.Sta.ShapefileFormat/Coordinate-Systems)
+- [ShapefileFormat Internationalization](IRI.Maptor.Sta.ShapefileFormat/Internationalization)
+- [ShapefileFormat Examples](IRI.Maptor.Sta.ShapefileFormat/Examples)
+- [ShapefileFormat API Reference](IRI.Maptor.Sta.ShapefileFormat/API-Reference)
+- [ShapefileFormat Troubleshooting](IRI.Maptor.Sta.ShapefileFormat/Troubleshooting)
 
 ### 🔧 IRI.Maptor.Ket
 - [IRI.Maptor.Ket Home](IRI.Maptor.Ket-Home)
